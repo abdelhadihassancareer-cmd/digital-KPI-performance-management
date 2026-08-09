@@ -1,5 +1,3 @@
-Sure — paste the following **directly into the README editor**. Do **not** add any extra text before or after it.
-
 # KPI Performance Management & Monitoring
 
 ## Project Overview
