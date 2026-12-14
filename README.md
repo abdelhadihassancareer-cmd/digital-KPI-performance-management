@@ -108,8 +108,6 @@ This project demonstrates practical skills in:
 
 This project was created as a personal portfolio project to demonstrate an understanding of KPI-based performance monitoring and Excel-based business analysis.
 
-It is not an SAP implementation and does not represent professional SAP experience.
-
 ## Future Improvements
 
 Possible future improvements include:
